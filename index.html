@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HNY!</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@300;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="heart-container"></div>
+
+    <header class="hero" id="hero">
+      <div class="hero-content">
+        <h1>Happy New Year, Love!</h1>
+        <p>Another year of making memories with you.</p>
+      </div>
+    </header>
+
+    <section class="gallery-section">
+      <div class="gallery-container" id="galleryContainer">
+        <div class="polaroid" onclick="flipCard(this)">
+          <div class="polaroid-inner">
+            <div class="polaroid-front">
+              <img src="/img/1.jpg" alt="Us" class="polaroid-img" />
+            </div>
+            <div class="polaroid-back">
+              <p>First date as situationship??? (with belle tho)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="polaroid" onclick="flipCard(this)">
+          <div class="polaroid-inner">
+            <div class="polaroid-front">
+              <img src="img/2.jpg" alt="Us" class="polaroid-img" />
+            </div>
+            <div class="polaroid-back">
+              <p>First coffee shop date and exchange gift!!!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="polaroid" onclick="flipCard(this)">
+          <div class="polaroid-inner">
+            <div class="polaroid-front">
+              <img src="img/3.jpg" alt="Us" class="polaroid-img" />
+            </div>
+            <div class="polaroid-back">
+              <p>First coffee-aral together!!!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="polaroid" onclick="flipCard(this)">
+          <div class="polaroid-inner">
+            <div class="polaroid-front">
+              <img src="img/4.jpg" alt="Us" class="polaroid-img" />
+            </div>
+            <div class="polaroid-back">
+              <p>First jogging (walking talaga yon) together!!!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="polaroid" onclick="flipCard(this)">
+          <div class="polaroid-inner">
+            <div class="polaroid-front">
+              <img src="img/5.jpg" alt="Us" class="polaroid-img" />
+            </div>
+            <div class="polaroid-back">
+              <p>First time ma-witness mo ako umiyak!!! LOL jsdhajksasd</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="polaroid" onclick="flipCard(this)">
+          <div class="polaroid-inner">
+            <div class="polaroid-front">
+              <img src="img/6.jpg" alt="Us" class="polaroid-img" />
+            </div>
+            <div class="polaroid-back">
+              <p>At syempre, first momol!!! AJKSHDKASDJK</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-controls">
+        <button class="next-photo-btn" onclick="nextPhoto()">
+          Next Memory ➜
+        </button>
+        <div
+          class="tap-hint"
+          style="
+            position: relative;
+            bottom: 0;
+            margin-top: 10px;
+            animation: none;
+            font-weight: normal;
+          "
+        >
+          (Tap photo to flip)
+        </div>
+      </div>
+    </section>
+
+    <section class="envelope-section">
+      <div class="envelope-wrapper" id="envelope">
+        <div class="envelope">
+          <div class="envelope-flap"></div>
+          <div class="envelope-pocket"></div>
+
+          <div class="letter">
+            <div class="letter-content">
+              <h3>Happy New Year</h3>
+              <p>
+                To my love, my baby, my tariray!<br /><br />
+                I am so sorry kung away tayo habang ginagawa ko 'to (Dec 31
+                12am). I hope maging okay us before mag-new year or at least
+                kapag sinend ko sa'yo 'to. Anyway, I hope maging maganda ang
+                year na 'to sa'tin, like, maraming oppurtunities na dumating sa
+                ating life. Sobrang thankful ako na nandito ka sa buhay ko, and
+                I promise to be better this year for you and for us. Thank you
+                and I love you so much, love!
+                <br /><br />
+                Ang gwapo mong uyab, <br />
+                Pipoy
+              </p>
+              <button class="close-btn" onclick="closeEnvelope(event)">
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="tap-hint">Tap to open</div>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
